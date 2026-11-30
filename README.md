@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-22.04
 
     steps:
-      - name: Download project
+      - name: jarvisaiDownload project
         uses: actions/checkout@v4
 
       - name: Setup Java
